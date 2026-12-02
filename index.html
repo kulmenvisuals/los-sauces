@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta para el Colegio Los Sauces Pontevedra · Kulmen Visuals</title>
+<meta name="description" content="Campaña audiovisual de admisión para el Colegio Los Sauces Pontevedra, por Kulmen Visuals.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --negro:#09090b;--carbon:#131316;--carbon-2:#18181b;
+  --ambar:#f59715;--ambar-claro:#f7ab3d;
+  --hueso:#fafafa;--niebla:#a1a1aa;--niebla-2:#8a8a93;
+  --linea:rgba(250,250,250,.08);--linea-fuerte:rgba(250,250,250,.16);
+  --r:18px;--ease:cubic-bezier(.16,1,.3,1);
+  --sans:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;--mono:'Space Mono',ui-monospace,Menlo,monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--negro);color:var(--niebla);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--ambar);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+section{padding:96px 0;border-top:1px solid var(--linea)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ambar)}
+h1,h2,h3{color:var(--hueso);font-weight:600;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,76px)}
+h2{font-size:clamp(30px,4.2vw,48px);margin:14px 0 18px}
+h3{font-size:21px;line-height:1.25}
+em{font-style:italic;color:var(--ambar)}
+p.lead{font-size:clamp(17px,1.6vw,20px);max-width:660px;color:#c4c4cc}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;transition:transform .3s var(--ease),background .3s var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--ambar);color:#120a00}
+.btn-primary:hover{background:var(--ambar-claro)}
+.btn-ghost{border:1px solid var(--linea-fuerte);color:var(--hueso)}
+.btn-ghost:hover{background:rgba(250,250,250,.06)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+
+/* topbar */
+.top{position:sticky;top:0;z-index:50;background:rgba(9,9,11,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--linea)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.top img{height:40px;width:auto}
+.top .btn{min-height:40px;padding:0 18px;font-size:14px;gap:0}
+
+/* hero */
+.hero{padding:96px 0 88px;border-top:none;background:radial-gradient(900px 420px at 85% 0%,rgba(245,151,21,.10),transparent 70%)}
+.hero .eyebrow{display:block;margin-bottom:22px}
+.hero p.lead{margin-top:26px}
+
+/* cards */
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:var(--carbon);border:1px solid var(--linea);border-radius:var(--r);padding:26px}
+.card .n{font-family:var(--mono);font-size:13px;color:var(--ambar);margin-bottom:12px}
+.card p{margin-top:8px;font-size:15.5px}
+.ok .n{color:#8fd19e}
+.list-title{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--niebla-2);margin:40px 0 14px}
+
+/* media */
+.video{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:#000;border:1px solid var(--linea)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video.vert{aspect-ratio:9/16;max-width:300px}
+.split{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center}
+.split.rev{grid-template-columns:1fr 1.35fr}
+.caption{font-size:14px;color:var(--niebla-2);margin-top:12px}
+
+/* piezas */
+.pieza{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:44px;align-items:center;padding:48px 0;border-top:1px solid var(--linea)}
+.pieza:first-of-type{border-top:none;padding-top:24px}
+.pieza .tag{font-family:var(--mono);font-size:12px;color:var(--ambar);letter-spacing:.12em;text-transform:uppercase}
+.pieza h3{font-size:clamp(24px,2.6vw,32px);margin:10px 0 12px}
+.fotos{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:420px}
+.fotos img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+.fotos img:first-child{grid-row:span 2}
+
+/* precios */
+.plan{display:flex;flex-direction:column}
+.plan.rec{background:linear-gradient(180deg,rgba(245,151,21,.10),rgba(245,151,21,.02));border-color:rgba(245,151,21,.55)}
+.plan .badge{align-self:flex-start;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:var(--ambar);color:#120a00;padding:4px 10px;border-radius:999px;margin-bottom:14px}
+.plan .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--niebla-2);margin-bottom:14px}
+.plan ul{list-style:none;margin:18px 0 24px;display:flex;flex-direction:column;gap:9px}
+.plan li{padding-left:22px;position:relative;font-size:15.5px}
+.plan li::before{content:'';position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--ambar)}
+.plan .precio{margin-top:auto;border-top:1px solid var(--linea-fuerte);padding-top:16px;color:var(--hueso)}
+.plan .precio small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--niebla-2)}
+.plan .precio b{font-size:32px;font-weight:600;letter-spacing:-.02em}
+.plan .precio span{font-size:14px;color:var(--niebla)}
+.plan.extra{border-style:dashed}
+.nota{font-size:14px;color:var(--niebla-2);margin-top:20px;max-width:720px}
+
+/* compromisos */
+.stat{text-align:center;padding:30px 20px}
+.stat b{display:block;font-size:44px;line-height:1;color:var(--ambar);letter-spacing:-.02em;font-weight:600;white-space:nowrap}
+.stat span{display:block;margin-top:12px;font-size:15px}
+.timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:44px}
+.timeline div{border-top:3px solid var(--linea-fuerte);padding:16px 18px 0 0}
+.timeline div.on{border-top-color:var(--ambar)}
+.timeline b{color:var(--hueso);font-size:17px;display:block}
+.timeline span{font-size:14.5px}
+
+/* sobre mi */
+.me img{border-radius:var(--r);aspect-ratio:874/1000;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{font-size:13px;border:1px solid var(--linea-fuerte);border-radius:999px;padding:6px 12px;color:#c4c4cc}
+.clientes{margin-top:26px;font-size:14.5px;color:var(--niebla-2)}
+.clientes b{color:var(--hueso);font-weight:500}
+
+/* cierre */
+.cierre{text-align:center;background:radial-gradient(800px 360px at 50% 100%,rgba(245,151,21,.12),transparent 70%)}
+.cierre p.lead{margin:0 auto}
+.cierre .btns{justify-content:center}
+.contacto{margin-top:26px;font-size:15px}
+.contacto a{color:var(--hueso)}
+footer{border-top:1px solid var(--linea);padding:28px 0;font-size:13px;color:var(--niebla-2)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  section{padding:72px 0}
+  .g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .split,.split.rev,.pieza{grid-template-columns:1fr;gap:28px}
+  .timeline{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}
+  .fotos{height:320px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 20px}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .top .btn span.long{display:none}
+  .video.vert{max-width:240px;margin:0 auto}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <img src="logo-blanco.png" alt="Kulmen Visuals">
+    <a class="btn btn-primary" href="#llamada">Reservar<span class="long">&nbsp;una llamada</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Propuesta para el Colegio Los Sauces Pontevedra · Curso 2027/28</span>
+    <h1>Que cada familia recorra Los Sauces <em>antes de pisarlo.</em></h1>
+    <p class="lead">El colegio y la residencia, de un tirón, en la pantalla de cualquier familia, esté en Pontevedra, en Madrid o en otro país. Una campaña de admisión lista antes de sus jornadas de puertas abiertas.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="#llamada">Reservar una llamada de 30 minutos</a>
+      <a class="btn btn-ghost" href="#drone-tour">Ver un drone tour</a>
+    </div>
+  </div>
+</section>
+
+<section id="revision">
+  <div class="wrap">
+    <span class="eyebrow">Cómo se ve Los Sauces desde fuera</span>
+    <h2>Lo que ya funciona, y lo que falta por contar.</h2>
+    <p class="lead">Una revisión externa de su web, sus redes y su presencia en buscadores, hecha con información pública y con los ojos de una familia que todavía no les conoce.</p>
+
+    <div class="list-title">Lo que ya funciona</div>
+    <div class="grid g3">
+      <div class="card ok"><div class="n">01</div><h3>Unas redes vivas</h3><p>Un Instagram propio y constante, con piezas que llegan más allá de su propia comunidad.</p></div>
+      <div class="card ok"><div class="n">02</div><h3>Reconocimientos visibles</h3><p>Forbes y Micole aparecen donde una familia mira primero.</p></div>
+      <div class="card ok"><div class="n">03</div><h3>Un mensaje coherente</h3><p>Excelencia, valores, trato familiar e internacionalización, igual en web y en vídeo.</p></div>
+    </div>
+
+    <div class="list-title">Tres oportunidades</div>
+    <div class="grid g3">
+      <div class="card"><div class="n">01</div><h3>La residencia apenas se ve</h3><p>Es lo que más les distingue y lo que más interés despierta, y no tiene un material actual que la enseñe.</p></div>
+      <div class="card"><div class="n">02</div><h3>No se puede recorrer a distancia</h3><p>Una familia de fuera no tiene forma de ver el colegio por dentro antes de decidir si viene.</p></div>
+      <div class="card"><div class="n">03</div><h3>Pocas piezas para quien compara</h3><p>Las redes cuentan muy bien el día a día a quien ya es del colegio; falta lo que convence a quien aún no lo es.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="propuesta">
+  <div class="wrap">
+    <span class="eyebrow">La propuesta</span>
+    <h2>Una campaña de admisión, no vídeos sueltos.</h2>
+    <p class="lead">Cuatro piezas con un mismo objetivo: que más familias pidan visitar Los Sauces. Todo empieza con una sesión con la dirección para definir qué les distingue.</p>
+
+    <div class="pieza" id="drone-tour">
+      <div>
+        <span class="tag">01 · Drone tour</span>
+        <h3>El colegio y la residencia, de un tirón</h3>
+        <p>Un solo plano, sin cortes: la familia entra por la puerta, cruza el patio, sube a las aulas y pasa por los laboratorios, la piscina y la residencia. Se siente dentro antes de haber venido.</p>
+        <p style="margin-top:12px">Con los datos que una familia quiere saber en pantalla. Versión horizontal para la web y vertical para redes.</p>
+        <p class="caption">Ejemplo: drone tour para O Lagar de Jesús (Padrón), con versiones en español, inglés y vertical.</p>
+      </div>
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/pNruh2kHs0A?rel=0" title="Drone tour de O Lagar de Jesús, Padrón" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    </div>
+
+    <div class="pieza">
+      <div>
+        <span class="tag">02 · Testimonios en vídeo</span>
+        <h3>Las personas que mejor hablan de Los Sauces</h3>
+        <p>Una familia y un antiguo alumno residente, en dos piezas de 45 a 60 segundos con tono documental: cercanas, honestas y pensadas para emocionar a quien está decidiendo.</p>
+        <p class="caption">Ejemplo de tono documental: anuncio para Villa Boutique 1880.</p>
+      </div>
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yxJbeSQxR2Y?rel=0" title="Anuncio documental para Villa Boutique 1880" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+    </div>
+
+    <div class="pieza">
+      <div>
+        <span class="tag">03 · Piezas para redes</span>
+        <h3>Vídeos cortos que hablan a familias nuevas</h3>
+        <p>Piezas verticales con calendario de publicación ligado a su proceso de admisión, listas para promocionarse entre familias que buscan colegio en la zona.</p>
+        <p class="caption">Ejemplo: reel para Cabañas Ribeira Sacra.</p>
+      </div>
+      <div class="video vert"><iframe src="https://player.vimeo.com/video/1210437296?title=0&amp;byline=0&amp;portrait=0" title="Reel para Cabañas Ribeira Sacra" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+    </div>
+
+    <div class="pieza">
+      <div>
+        <span class="tag">04 · Reportaje fotográfico</span>
+        <h3>Las instalaciones, de un vistazo</h3>
+        <p>Interior y aérea, editado, para renovar la web, las redes y sus fichas en buscadores de colegios como Micole.</p>
+        <p class="caption">Ejemplos de reportajes de espacios realizados por Kulmen Visuals.</p>
+      </div>
+      <div class="fotos">
+        <img src="foto-2.jpg" alt="Vista aérea de cabañas en un valle" loading="lazy">
+        <img src="foto-1.jpg" alt="Salón luminoso con vistas al valle" loading="lazy">
+        <img src="foto-3.jpg" alt="Interior de madera con chimenea" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="alcances">
+  <div class="wrap">
+    <span class="eyebrow">Elija su alcance</span>
+    <h2>Dos alcances y ampliaciones a medida.</h2>
+    <div class="grid g3" style="margin-top:34px">
+      <div class="card plan">
+        <div class="lbl">Para empezar</div>
+        <h3>Primera impresión</h3>
+        <ul>
+          <li>Drone tour del colegio y la residencia</li>
+          <li>Reportaje fotográfico (30 fotos)</li>
+          <li>4 piezas para redes</li>
+          <li>1 jornada de rodaje</li>
+        </ul>
+        <div class="precio"><small>Desde</small><b>1.690 €</b> <span>+ IVA</span></div>
+      </div>
+      <div class="card plan rec">
+        <div class="badge">Recomendada</div>
+        <h3>Campaña de admisión</h3>
+        <ul>
+          <li>Drone tour del colegio y la residencia</li>
+          <li>2 testimonios en vídeo</li>
+          <li>Reportaje fotográfico (50 fotos)</li>
+          <li>6 piezas para redes</li>
+          <li>Vídeo para pantalla y QR en puertas abiertas</li>
+          <li>Calendario de publicación</li>
+          <li>2 jornadas de rodaje</li>
+        </ul>
+        <div class="precio"><small>Desde</small><b>3.290 €</b> <span>+ IVA</span></div>
+      </div>
+      <div class="card plan extra">
+        <div class="lbl">A medida</div>
+        <h3>Ampliaciones</h3>
+        <ul>
+          <li>Cobertura de eventos del colegio: fotografía y reel</li>
+          <li>Versión en inglés</li>
+          <li>Piezas para redes durante el curso</li>
+          <li>Informe de resultados</li>
+        </ul>
+        <div class="precio"><small>Se suman a cualquier opción</small><b style="font-size:22px">Bajo presupuesto</b></div>
+      </div>
+    </div>
+    <p class="nota">Precios orientativos; el presupuesto cerrado se envía tras una primera reunión. Incluyen permisos de vuelo, seguro de responsabilidad civil y desplazamiento.</p>
+  </div>
+</section>
+
+<section id="como-trabajo">
+  <div class="wrap">
+    <span class="eyebrow">Cómo trabajo</span>
+    <h2>Rápido, claro y sin alterar el colegio.</h2>
+    <div class="grid g4" style="margin-top:34px">
+      <div class="card stat"><b>48 h</b><span>para enviarle la propuesta tras la reunión</span></div>
+      <div class="card stat"><b>10 días</b><span>laborables para entregar drone tour y fotografías</span></div>
+      <div class="card stat"><b>1</b><span>sola interlocutora, del guion a la entrega final</span></div>
+      <div class="card stat"><b>0</b><span>clases interrumpidas: rodaje por franjas pactadas</span></div>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h3>La imagen de sus alumnos, protegida</h3>
+      <p>Solo aparecen en primer plano los alumnos con autorización de sus familias. El resto, de espaldas o desenfocados, sin apartar a nadie de la actividad. Lo dejamos por escrito antes de grabar.</p>
+    </div>
+    <div class="timeline">
+      <div class="on"><b>Diciembre</b><span>Reunión y plan de campaña</span></div>
+      <div><b>Enero</b><span>Rodaje en el colegio</span></div>
+      <div class="on"><b>Febrero</b><span>Drone tour, fotografías y primeras piezas</span></div>
+      <div><b>Primavera</b><span>Testimonios y puertas abiertas</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="quien">
+  <div class="wrap split rev me">
+    <img src="io.jpg" alt="Io Rodríguez con gafas de dron FPV">
+    <div>
+      <span class="eyebrow">Quién está detrás</span>
+      <h2>Soy Io Rodríguez.</h2>
+      <p>Creadora audiovisual y piloto de drones en Pontevedra. Detrás de Kulmen Visuals estoy yo: preparo, grabo, vuelo y edito cada proyecto, así que hablará siempre con la misma persona, de la primera reunión a la entrega final.</p>
+      <p style="margin-top:14px">Trabajo con un objetivo concreto en cada pieza, y me tomo el tiempo de entender qué hace distinto a cada cliente antes de encender una cámara.</p>
+      <div class="chips">
+        <span>Piloto certificada por AESA</span>
+        <span>Operadora registrada desde 2023</span>
+        <span>Seguro de responsabilidad civil</span>
+        <span>Grado en Multimedia</span>
+      </div>
+      <p class="clientes">Han confiado en Kulmen Visuals, entre otros: <b>Banca March, Norvento, Cobre San Rafael, Grupo Country Homes y XGAP Fitness Center.</b></p>
+    </div>
+  </div>
+</section>
+
+<section id="llamada" class="cierre">
+  <div class="wrap">
+    <span class="eyebrow">Siguiente paso</span>
+    <h2>¿Lo vemos juntos <em>en 30 minutos?</em></h2>
+    <p class="lead">Una llamada o una reunión en el colegio para conocer sus objetivos de admisión y adaptar la propuesta a Los Sauces. Sin compromiso.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="mailto:hola@kulmenvisuals.com?subject=Reserva%20de%20llamada%20%C2%B7%20Los%20Sauces%20Pontevedra&amp;body=Hola%20Io%2C%0A%0AMe%20gustar%C3%ADa%20reservar%20una%20llamada%20de%2030%20minutos%20para%20ver%20la%20propuesta.%0A%0AD%C3%ADas%20y%20horas%20que%20me%20vienen%20bien%3A%20%0ATel%C3%A9fono%20de%20contacto%3A%20%0A%0AUn%20saludo.">Reservar una llamada</a>
+      <a class="btn btn-ghost" href="https://wa.me/34652405654?text=Hola%20Io%2C%20escribo%20del%20Colegio%20Los%20Sauces%20Pontevedra.%20Me%20gustar%C3%ADa%20reservar%20una%20llamada%20para%20ver%20la%20propuesta." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    </div>
+    <p class="contacto">o llame directamente al <a href="tel:+34652405654">652 405 654</a> · <a href="mailto:hola@kulmenvisuals.com">hola@kulmenvisuals.com</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Kulmen Visuals · Pontevedra · <a href="https://kulmenvisuals.com" target="_blank" rel="noopener">kulmenvisuals.com</a></span>
+    <span>Propuesta preparada para el Colegio Los Sauces Pontevedra · Diciembre de 2026</span>
+  </div>
+</footer>
+</body>
+</html>
