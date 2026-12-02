@@ -122,85 +122,6 @@ p.lead{font-size:clamp(17px,1.6vw,20px);max-width:660px;color:#c4c4cc}
 footer{border-top:1px solid var(--linea);padding:28px 0;font-size:13px;color:var(--niebla-2)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
-/* revisión */
-.rev-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:44px 0 16px}
-.rev-head p{font-size:15px;color:var(--niebla-2)}
-.pill{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:6px 13px;border-radius:999px}
-.pill.ok{color:#8fd19e;background:rgba(143,209,158,.10);border:1px solid rgba(143,209,158,.28)}
-.pill.op{color:var(--ambar);background:rgba(245,151,21,.10);border:1px solid rgba(245,151,21,.35)}
-.fuertes{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--linea);border-radius:var(--r);background:var(--carbon);overflow:hidden}
-.fuertes li{display:flex;gap:14px;padding:22px 24px}
-.fuertes li+li{border-left:1px solid var(--linea)}
-.fuertes svg{flex:none;width:26px;height:26px;margin-top:1px}
-.fuertes b{display:block;color:var(--hueso);font-weight:600;font-size:17px;line-height:1.3}
-.fuertes span{display:block;font-size:14.5px;margin-top:4px}
-.puente{margin:64px 0 8px;padding-left:24px;border-left:3px solid var(--ambar);font-size:clamp(22px,2.8vw,34px);line-height:1.25;color:var(--hueso);font-weight:500;letter-spacing:-.01em;max-width:900px;text-wrap:balance}
-.opo{display:flex;flex-direction:column;background:var(--carbon);border:1px solid var(--linea);border-radius:var(--r);overflow:hidden;transition:border-color .3s var(--ease),transform .3s var(--ease)}
-.opo:hover{border-color:rgba(245,151,21,.45);transform:translateY(-3px)}
-.opo-body{padding:26px 26px 22px;flex:1}
-.opo-n{font-size:56px;font-weight:600;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(245,151,21,.75);letter-spacing:-.03em;margin-bottom:18px}
-.opo h3{font-size:22px}
-.opo .k{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--niebla-2);margin:16px 0 6px}
-.opo p{font-size:15.5px}
-.sol{display:block;text-decoration:none;padding:20px 26px 22px;background:rgba(245,151,21,.08);border-top:1px solid rgba(245,151,21,.25)}
-.sol .k{color:var(--ambar);margin:0 0 6px}
-.sol b{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;color:var(--hueso);font-weight:600;font-size:16px;line-height:1.35}
-.sol b i{font-style:normal;color:var(--ambar);transition:transform .3s var(--ease)}
-.sol:hover b i{transform:translateX(4px)}
-
-/* mockup reels */
-.ig{position:relative;width:100%;max-width:300px;aspect-ratio:9/16;margin:0 auto;border-radius:38px;border:8px solid #1d1d21;box-shadow:0 0 0 1px var(--linea-fuerte),0 30px 80px -20px rgba(0,0,0,.8),0 0 120px -40px rgba(245,151,21,.35);overflow:hidden;background:#000;color:#fff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.3}
-.ig-track{position:absolute;top:0;left:0;right:0;height:500%;display:flex;flex-direction:column;animation:igscroll 16s var(--ease) infinite}
-@keyframes igscroll{0%,20%{transform:translateY(0)}25%,45%{transform:translateY(-20%)}50%,70%{transform:translateY(-40%)}75%,95%{transform:translateY(-60%)}100%{transform:translateY(-80%)}}
-.reel{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 58px 40px 18px;overflow:hidden}
-.reel::before{content:'';position:absolute;inset:-10%;background:var(--bg);animation:kb 8s ease-in-out infinite alternate}
-@keyframes kb{to{transform:scale(1.12) translate(-3%,2%)}}
-.reel::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,transparent 22%,transparent 55%,rgba(0,0,0,.7) 100%)}
-.reel>*{position:relative;z-index:1}
-.r1{--bg:radial-gradient(120% 80% at 20% 15%,#3c6e71 0%,#1b3a40 45%,#0b1416 100%)}
-.r2{--bg:radial-gradient(120% 80% at 80% 20%,#b7791f 0%,#5a3510 50%,#160c03 100%)}
-.r3{--bg:radial-gradient(120% 80% at 30% 80%,#3b4a7a 0%,#1d2440 50%,#0a0c16 100%)}
-.r4{--bg:radial-gradient(120% 80% at 70% 70%,#4d6b3a 0%,#243418 50%,#0b1207 100%)}
-.reel .kick{align-self:flex-start;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:#fff;color:#000;padding:4px 8px;border-radius:4px;margin-bottom:12px}
-.reel .hook{font-size:24px;font-weight:800;line-height:1.12;letter-spacing:-.01em;text-shadow:0 2px 18px rgba(0,0,0,.4)}
-.reel .hook em{font-style:normal;color:#ffc46b}
-.reel .sticker{align-self:flex-start;margin-top:16px;font-size:12px;font-weight:700;background:var(--ambar);color:#120a00;padding:7px 13px;border-radius:999px}
-.ig-foot{position:absolute;left:14px;right:58px;bottom:22px;font-size:12.5px}
-.ig-user{display:flex;align-items:center;gap:8px;font-weight:700;white-space:nowrap}
-.ig-av{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ambar);color:#120a00;font-size:9.5px;font-weight:800;display:grid;place-items:center;border:1.5px solid #fff}
-.ig-follow{border:1px solid rgba(255,255,255,.7);border-radius:7px;padding:2px 8px;font-size:11px;font-weight:600}
-.ig-cap{margin-top:7px;opacity:.92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ig-audio{margin-top:5px;font-size:11px;opacity:.8}
-.ig-head{position:absolute;top:0;left:0;right:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:16px 16px 0;font-weight:700;font-size:18px}
-.ig-head svg{width:22px;height:22px}
-.ig-side{position:absolute;right:10px;bottom:70px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:15px;font-size:11px;font-weight:600;text-align:center}
-.ig-side svg{width:25px;height:25px;display:block;margin:0 auto 3px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.ig-side .like path{animation:like 4s ease infinite;transform-origin:center;transform-box:fill-box}
-@keyframes like{0%,50%{fill:transparent;stroke:#fff;transform:scale(1)}56%{fill:#ff3040;stroke:#ff3040;transform:scale(1.3)}62%,92%{fill:#ff3040;stroke:#ff3040;transform:scale(1)}100%{fill:transparent;stroke:#fff}}
-.ig-prog{position:absolute;left:0;right:0;bottom:0;z-index:2;height:2px;background:rgba(255,255,255,.25)}
-.ig-prog i{display:block;height:100%;background:#fff;transform-origin:left;animation:prog 4s linear infinite}
-@keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@media (prefers-reduced-motion:reduce){.ig-track,.reel::before,.ig-prog i,.ig-side .like path{animation:none}}
-@media (max-width:900px){
-  .fuertes{grid-template-columns:1fr}
-  .fuertes li+li{border-left:none;border-top:1px solid var(--linea)}
-  .grid.oportunidades{grid-template-columns:1fr}
-  .ig{max-width:270px}
-}
-
-/* flujo */
-.top .btn{transition:opacity .35s var(--ease),transform .35s var(--ease)}
-.top.pre .btn{opacity:0;transform:translateY(-6px);pointer-events:none}
-.firma{margin-top:22px;font-size:15px;color:var(--niebla-2)}
-.firma b{color:var(--hueso);font-weight:500}
-.indice{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
-.indice a{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px 0 12px;border:1px solid var(--linea-fuerte);border-radius:999px;text-decoration:none;color:var(--hueso);font-size:15px;transition:border-color .3s var(--ease),background .3s var(--ease)}
-.indice a:hover{border-color:rgba(245,151,21,.6);background:rgba(245,151,21,.06)}
-.indice span{font-family:var(--mono);font-size:11px;color:var(--ambar)}
-.lectura{margin-top:16px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--niebla-2)}
-.plazo{margin:22px auto 0;max-width:560px;font-size:15px;color:var(--niebla-2)}
-.plazo b{color:var(--hueso);font-weight:500}
-
 @media (max-width:900px){
   section{padding:72px 0}
   .g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -218,7 +139,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </head>
 <body>
 
-<header class="top pre">
+<header class="top">
   <div class="wrap">
     <img src="logo-blanco.png" alt="Kulmen Visuals">
     <a class="btn btn-primary" href="#llamada">Reservar<span class="long">&nbsp;una llamada</span></a>
@@ -231,69 +152,38 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <span class="eyebrow">Propuesta para el Colegio Los Sauces Pontevedra · Curso 2027/28</span>
     <h1>Que cada familia recorra Los Sauces <em>antes de pisarlo.</em></h1>
     <p class="lead">El colegio y la residencia, de un tirón, en la pantalla de cualquier familia, esté en Pontevedra, en Madrid o en otro país. Una campaña de admisión lista antes de sus jornadas de puertas abiertas.</p>
-    <p class="firma">Preparada por <b>Io Rodríguez</b> · Kulmen Visuals, Pontevedra</p>
-    <nav class="indice" aria-label="Contenido de la propuesta">
-      <a href="#revision"><span>01</span>Diagnóstico</a>
-      <a href="#propuesta"><span>02</span>La propuesta</a>
-      <a href="#como-trabajo"><span>03</span>Cómo trabajo</a>
-      <a href="#quien"><span>04</span>Quién soy</a>
-      <a href="#alcances"><span>05</span>Inversión</a>
-    </nav>
-    <p class="lectura">Lectura de 3 minutos</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="#llamada">Reservar una llamada de 30 minutos</a>
+      <a class="btn btn-ghost" href="#drone-tour">Ver un drone tour</a>
+    </div>
   </div>
 </section>
 
 <section id="revision">
   <div class="wrap">
-    <span class="eyebrow">01 · Diagnóstico</span>
+    <span class="eyebrow">Cómo se ve Los Sauces desde fuera</span>
     <h2>Lo que ya funciona, y lo que falta por contar.</h2>
     <p class="lead">Una revisión externa de su web, sus redes y su presencia en buscadores, hecha con información pública y con los ojos de una familia que todavía no les conoce.</p>
 
-    <div class="rev-head"><span class="pill ok">Lo que ya funciona</span><p>Una base sólida sobre la que construir.</p></div>
-    <ul class="fuertes">
-      <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="rgba(143,209,158,.14)" stroke="#8fd19e" stroke-width="1.4"/><path d="M8 13.4l3.4 3.3L18.2 9.6" fill="none" stroke="#8fd19e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Unas redes vivas</b><span>Instagram propio y constante, con piezas que llegan más allá de su comunidad.</span></div></li>
-      <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="rgba(143,209,158,.14)" stroke="#8fd19e" stroke-width="1.4"/><path d="M8 13.4l3.4 3.3L18.2 9.6" fill="none" stroke="#8fd19e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Reconocimientos visibles</b><span>Forbes y Micole aparecen donde una familia mira primero.</span></div></li>
-      <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="rgba(143,209,158,.14)" stroke="#8fd19e" stroke-width="1.4"/><path d="M8 13.4l3.4 3.3L18.2 9.6" fill="none" stroke="#8fd19e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Un mensaje coherente</b><span>Excelencia, valores, trato familiar e internacionalización, igual en web y en vídeo.</span></div></li>
-    </ul>
+    <div class="list-title">Lo que ya funciona</div>
+    <div class="grid g3">
+      <div class="card ok"><div class="n">01</div><h3>Unas redes vivas</h3><p>Un Instagram propio y constante, con piezas que llegan más allá de su propia comunidad.</p></div>
+      <div class="card ok"><div class="n">02</div><h3>Reconocimientos visibles</h3><p>Forbes y Micole aparecen donde una familia mira primero.</p></div>
+      <div class="card ok"><div class="n">03</div><h3>Un mensaje coherente</h3><p>Excelencia, valores, trato familiar e internacionalización, igual en web y en vídeo.</p></div>
+    </div>
 
-    <p class="puente">Sus redes ya hablan muy bien a quien está dentro. <em>Falta hablar a la familia que todavía está fuera.</em></p>
-
-    <div class="rev-head"><span class="pill op">Tres oportunidades</span><p>Cada una tiene respuesta en la campaña.</p></div>
-    <div class="grid g3 oportunidades">
-      <article class="opo">
-        <div class="opo-body">
-          <div class="opo-n">01</div>
-          <h3>La residencia apenas se ve</h3>
-          <span class="k">Hoy</span>
-          <p>Es lo que más les distingue y no hay un material actual que la enseñe.</p>
-        </div>
-        <a class="sol" href="#drone-tour"><span class="k">La respuesta</span><b>Drone tour y fotografías de la residencia <i>→</i></b></a>
-      </article>
-      <article class="opo">
-        <div class="opo-body">
-          <div class="opo-n">02</div>
-          <h3>No se puede recorrer a distancia</h3>
-          <span class="k">Hoy</span>
-          <p>Una familia de fuera no puede ver el colegio por dentro antes de decidir si viene.</p>
-        </div>
-        <a class="sol" href="#drone-tour"><span class="k">La respuesta</span><b>Un recorrido sin cortes, desde cualquier pantalla <i>→</i></b></a>
-      </article>
-      <article class="opo">
-        <div class="opo-body">
-          <div class="opo-n">03</div>
-          <h3>Pocas piezas para quien compara</h3>
-          <span class="k">Hoy</span>
-          <p>Las redes cuentan el día a día a quien ya es del colegio, no a quien aún lo está eligiendo.</p>
-        </div>
-        <a class="sol" href="#videos-cortos"><span class="k">La respuesta</span><b>Vídeos cortos y testimonios para familias nuevas <i>→</i></b></a>
-      </article>
+    <div class="list-title">Tres oportunidades</div>
+    <div class="grid g3">
+      <div class="card"><div class="n">01</div><h3>La residencia apenas se ve</h3><p>Es lo que más les distingue y lo que más interés despierta, y no tiene un material actual que la enseñe.</p></div>
+      <div class="card"><div class="n">02</div><h3>No se puede recorrer a distancia</h3><p>Una familia de fuera no tiene forma de ver el colegio por dentro antes de decidir si viene.</p></div>
+      <div class="card"><div class="n">03</div><h3>Pocas piezas para quien compara</h3><p>Las redes cuentan muy bien el día a día a quien ya es del colegio; falta lo que convence a quien aún no lo es.</p></div>
     </div>
   </div>
 </section>
 
 <section id="propuesta">
   <div class="wrap">
-    <span class="eyebrow">02 · La propuesta</span>
+    <span class="eyebrow">La propuesta</span>
     <h2>Una campaña de admisión, no vídeos sueltos.</h2>
     <p class="lead">Cuatro piezas con un mismo objetivo: que más familias pidan visitar Los Sauces. Todo empieza con una sesión con la dirección para definir qué les distingue.</p>
 
@@ -318,29 +208,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yxJbeSQxR2Y?rel=0" title="Anuncio documental para Villa Boutique 1880" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
     </div>
 
-    <div class="pieza" id="videos-cortos">
+    <div class="pieza">
       <div>
-        <span class="tag">03 · Vídeos cortos</span>
-        <h3>Vídeos cortos enfocados a familias nuevas</h3>
-        <p>Piezas verticales que responden a las dudas de una familia que aún no conoce el colegio, con un calendario de publicación ligado a su proceso de admisión y listas para promocionarse entre familias que buscan colegio en la zona.</p>
-        <p class="caption">El contenido se adapta según sus objetivos.</p>
+        <span class="tag">03 · Piezas para redes</span>
+        <h3>Vídeos cortos que hablan a familias nuevas</h3>
+        <p>Piezas verticales con calendario de publicación ligado a su proceso de admisión, listas para promocionarse entre familias que buscan colegio en la zona.</p>
+        <p class="caption">Ejemplo: reel para Cabañas Ribeira Sacra.</p>
       </div>
-      <div class="ig" role="img" aria-label="Simulación de vídeos cortos en el Instagram del colegio: un día en la residencia, las preguntas de las familias, un testimonio y la visita de puertas abiertas">
-        <div class="ig-track" aria-hidden="true">
-          <div class="reel r1"><span class="kick">Residencia</span><p class="hook">Un día en la residencia, <em>en 30 segundos</em></p><div class="ig-foot"><div class="ig-user"><span class="ig-av">LS</span>Los Sauces <span class="ig-follow">Seguir</span></div><div class="ig-cap">De la mañana a la noche, así se vive dentro · Admisión 27/28</div><div class="ig-audio">♪ Audio original</div></div></div>
-          <div class="reel r2"><span class="kick">Admisión 27/28</span><p class="hook">Las 3 preguntas que nos hacen <em>todas</em> las familias</p><div class="ig-foot"><div class="ig-user"><span class="ig-av">LS</span>Los Sauces <span class="ig-follow">Seguir</span></div><div class="ig-cap">Respondemos lo que más os preguntáis antes de visitarnos</div><div class="ig-audio">♪ Audio original</div></div></div>
-          <div class="reel r3"><span class="kick">Familias</span><p class="hook">«Lo que más nos convenció <em>fue…</em>»</p><div class="ig-foot"><div class="ig-user"><span class="ig-av">LS</span>Los Sauces <span class="ig-follow">Seguir</span></div><div class="ig-cap">Una familia nos cuenta por qué eligió Los Sauces</div><div class="ig-audio">♪ Audio original</div></div></div>
-          <div class="reel r4"><span class="kick">Puertas abiertas</span><p class="hook">Así será tu visita a <em>Los Sauces</em></p><span class="sticker">Reserva tu visita</span><div class="ig-foot"><div class="ig-user"><span class="ig-av">LS</span>Los Sauces <span class="ig-follow">Seguir</span></div><div class="ig-cap">Jornadas de puertas abiertas · Enlace en el perfil</div><div class="ig-audio">♪ Audio original</div></div></div>
-          <div class="reel r1"><span class="kick">Residencia</span><p class="hook">Un día en la residencia, <em>en 30 segundos</em></p><div class="ig-foot"><div class="ig-user"><span class="ig-av">LS</span>Los Sauces <span class="ig-follow">Seguir</span></div><div class="ig-cap">De la mañana a la noche, así se vive dentro · Admisión 27/28</div><div class="ig-audio">♪ Audio original</div></div></div>
-        </div>
-        <div class="ig-head" aria-hidden="true">Reels<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-        <div class="ig-side" aria-hidden="true">
-          <div class="like"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>1.284</div>
-          <div><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.2A8 8 0 1 1 20 11.5z"/></svg>96</div>
-          <div><svg viewBox="0 0 24 24"><path d="M21 4L3 11l7 2.5L12.5 21z"/><path d="M10 13.5L21 4"/></svg>212</div>
-        </div>
-        <div class="ig-prog" aria-hidden="true"><i></i></div>
-      </div>
+      <div class="video vert"><iframe src="https://player.vimeo.com/video/1210437296?title=0&amp;byline=0&amp;portrait=0" title="Reel para Cabañas Ribeira Sacra" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
     </div>
 
     <div class="pieza">
@@ -359,51 +234,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section id="como-trabajo">
-  <div class="wrap">
-    <span class="eyebrow">03 · Cómo trabajo</span>
-    <h2>Rápido, claro y sin alterar el colegio.</h2>
-    <div class="grid g4" style="margin-top:34px">
-      <div class="card stat"><b>48 h</b><span>para enviarle la propuesta tras la reunión</span></div>
-      <div class="card stat"><b>10 días</b><span>laborables para entregar drone tour y fotografías</span></div>
-      <div class="card stat"><b>1</b><span>sola interlocutora, del guion a la entrega final</span></div>
-      <div class="card stat"><b>0</b><span>clases interrumpidas: rodaje por franjas pactadas</span></div>
-    </div>
-    <div class="card" style="margin-top:18px">
-      <h3>La imagen de sus alumnos, protegida</h3>
-      <p>Solo aparecen en primer plano los alumnos con autorización de sus familias. El resto, de espaldas o desenfocados, sin apartar a nadie de la actividad. Lo dejamos por escrito antes de grabar.</p>
-    </div>
-    <div class="timeline">
-      <div class="on"><b>Diciembre</b><span>Reunión y plan de campaña</span></div>
-      <div><b>Enero</b><span>Rodaje en el colegio</span></div>
-      <div class="on"><b>Febrero</b><span>Drone tour, fotografías y primeras piezas</span></div>
-      <div><b>Primavera</b><span>Testimonios y puertas abiertas</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="quien">
-  <div class="wrap split rev me">
-    <img src="io.jpg" alt="Io Rodríguez con gafas de dron FPV">
-    <div>
-      <span class="eyebrow">04 · Quién soy</span>
-      <h2>Soy Io Rodríguez.</h2>
-      <p>Creadora audiovisual y piloto de drones en Pontevedra. Detrás de Kulmen Visuals estoy yo: preparo, grabo, vuelo y edito cada proyecto, así que hablará siempre con la misma persona, de la primera reunión a la entrega final.</p>
-      <p style="margin-top:14px">Trabajo con un objetivo concreto en cada pieza, y me tomo el tiempo de entender qué hace distinto a cada cliente antes de encender una cámara.</p>
-      <div class="chips">
-        <span>Piloto certificada por AESA</span>
-        <span>Operadora registrada desde 2023</span>
-        <span>Seguro de responsabilidad civil</span>
-        <span>Grado en Multimedia</span>
-      </div>
-      <p class="clientes">Han confiado en Kulmen Visuals, entre otros: <b>Banca March, Norvento, Cobre San Rafael, Grupo Country Homes y XGAP Fitness Center.</b></p>
-    </div>
-  </div>
-</section>
-
 <section id="alcances">
   <div class="wrap">
-    <span class="eyebrow">05 · Inversión</span>
+    <span class="eyebrow">Elija su alcance</span>
     <h2>Dos alcances y ampliaciones a medida.</h2>
     <div class="grid g3" style="margin-top:34px">
       <div class="card plan">
@@ -447,16 +280,58 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
+<section id="como-trabajo">
+  <div class="wrap">
+    <span class="eyebrow">Cómo trabajo</span>
+    <h2>Rápido, claro y sin alterar el colegio.</h2>
+    <div class="grid g4" style="margin-top:34px">
+      <div class="card stat"><b>48 h</b><span>para enviarle la propuesta tras la reunión</span></div>
+      <div class="card stat"><b>10 días</b><span>laborables para entregar drone tour y fotografías</span></div>
+      <div class="card stat"><b>1</b><span>sola interlocutora, del guion a la entrega final</span></div>
+      <div class="card stat"><b>0</b><span>clases interrumpidas: rodaje por franjas pactadas</span></div>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h3>La imagen de sus alumnos, protegida</h3>
+      <p>Solo aparecen en primer plano los alumnos con autorización de sus familias. El resto, de espaldas o desenfocados, sin apartar a nadie de la actividad. Lo dejamos por escrito antes de grabar.</p>
+    </div>
+    <div class="timeline">
+      <div class="on"><b>Diciembre</b><span>Reunión y plan de campaña</span></div>
+      <div><b>Enero</b><span>Rodaje en el colegio</span></div>
+      <div class="on"><b>Febrero</b><span>Drone tour, fotografías y primeras piezas</span></div>
+      <div><b>Primavera</b><span>Testimonios y puertas abiertas</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="quien">
+  <div class="wrap split rev me">
+    <img src="io.jpg" alt="Io Rodríguez con gafas de dron FPV">
+    <div>
+      <span class="eyebrow">Quién está detrás</span>
+      <h2>Soy Io Rodríguez.</h2>
+      <p>Creadora audiovisual y piloto de drones en Pontevedra. Detrás de Kulmen Visuals estoy yo: preparo, grabo, vuelo y edito cada proyecto, así que hablará siempre con la misma persona, de la primera reunión a la entrega final.</p>
+      <p style="margin-top:14px">Trabajo con un objetivo concreto en cada pieza, y me tomo el tiempo de entender qué hace distinto a cada cliente antes de encender una cámara.</p>
+      <div class="chips">
+        <span>Piloto certificada por AESA</span>
+        <span>Operadora registrada desde 2023</span>
+        <span>Seguro de responsabilidad civil</span>
+        <span>Grado en Multimedia</span>
+      </div>
+      <p class="clientes">Han confiado en Kulmen Visuals, entre otros: <b>Banca March, Norvento, Cobre San Rafael, Grupo Country Homes y XGAP Fitness Center.</b></p>
+    </div>
+  </div>
+</section>
+
 <section id="llamada" class="cierre">
   <div class="wrap">
     <span class="eyebrow">Siguiente paso</span>
     <h2>¿Lo vemos juntos <em>en 30 minutos?</em></h2>
-    <p class="lead">Una llamada o una reunión en el colegio para conocer sus objetivos de admisión y ajustar la propuesta a Los Sauces. Sin compromiso.</p>
-    <p class="plazo">Para tener el material listo antes de sus puertas abiertas, lo ideal es <b>reunirnos en diciembre y rodar en enero</b>.</p>
+    <p class="lead">Una llamada o una reunión en el colegio para conocer sus objetivos de admisión y adaptar la propuesta a Los Sauces. Sin compromiso.</p>
     <div class="btns">
       <a class="btn btn-primary" href="mailto:hola@kulmenvisuals.com?subject=Reserva%20de%20llamada%20%C2%B7%20Los%20Sauces%20Pontevedra&amp;body=Hola%20Io%2C%0A%0AMe%20gustar%C3%ADa%20reservar%20una%20llamada%20de%2030%20minutos%20para%20ver%20la%20propuesta.%0A%0AD%C3%ADas%20y%20horas%20que%20me%20vienen%20bien%3A%20%0ATel%C3%A9fono%20de%20contacto%3A%20%0A%0AUn%20saludo.">Reservar una llamada</a>
+      <a class="btn btn-ghost" href="https://wa.me/34652405654?text=Hola%20Io%2C%20escribo%20del%20Colegio%20Los%20Sauces%20Pontevedra.%20Me%20gustar%C3%ADa%20reservar%20una%20llamada%20para%20ver%20la%20propuesta." target="_blank" rel="noopener">Escribir por WhatsApp</a>
     </div>
-    <p class="contacto">o escríbame por <a href="https://wa.me/34652405654?text=Hola%20Io%2C%20escribo%20del%20Colegio%20Los%20Sauces%20Pontevedra.%20Me%20gustar%C3%ADa%20reservar%20una%20llamada%20para%20ver%20la%20propuesta." target="_blank" rel="noopener">WhatsApp</a>, llame al <a href="tel:+34652405654">652 405 654</a> o escriba a <a href="mailto:hola@kulmenvisuals.com">hola@kulmenvisuals.com</a></p>
+    <p class="contacto">o llame directamente al <a href="tel:+34652405654">652 405 654</a> · <a href="mailto:hola@kulmenvisuals.com">hola@kulmenvisuals.com</a></p>
   </div>
 </section>
 </main>
@@ -467,10 +342,5 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <span>Propuesta preparada para el Colegio Los Sauces Pontevedra · Diciembre de 2026</span>
   </div>
 </footer>
-<script>
-(function(){var top=document.querySelector('.top'),hero=document.querySelector('.hero');
-if(!('IntersectionObserver' in window)||!top||!hero){if(top)top.classList.remove('pre');return;}
-new IntersectionObserver(function(e){top.classList.toggle('pre',e[0].isIntersecting);},{rootMargin:'-68px 0px 0px 0px'}).observe(hero);})();
-</script>
 </body>
 </html>
